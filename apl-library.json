@@ -1,20 +1,20 @@
 {
-  "name": "aliyun_python_sdk_sts",
-  "package": "aliyun-python-sdk-sts",
-  "version": "1.0.0",
-  "title": "مكتبة aliyun_python_sdk_sts — مكتبة aliyunsdksts للغة APL للغة APL",
-  "description": "مكتبة aliyunsdksts للغة APL. كلمات عربية للغة APL تلف حزمة aliyunsdksts.",
-  "entry": "aliyun_python_sdk_sts_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aliyun-python-sdk-sts"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aliyun_python_sdk_sts"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aliyun_python_sdk_sts"
+ "name": "aliyun_python_sdk_sts",
+ "package": "aliyun-python-sdk-sts",
+ "version": "1.0.0",
+ "title": "مكتبة aliyun_python_sdk_sts للغة APL",
+ "description": "مكتبة aliyunsdksts للغة APL. كلمات عربية للغة APL تلف حزمة aliyunsdksts.",
+ "entry": "aliyun_python_sdk_sts_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aliyun-python-sdk-sts"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aliyun_python_sdk_sts"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aliyun_python_sdk_sts"
 }
